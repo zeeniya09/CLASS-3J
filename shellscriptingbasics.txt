@@ -1,0 +1,29 @@
+//basics we have learnt about shell scripting and we have performed these examples on ubuntu and git bash terminal
+
+// variables---
+name="Zeeniya"
+age=18
+
+echo "My name is $name"
+echo "Age is $age"
+
+//inputs
+echo "Enter your name:"
+read name
+echo "Hello $name"
+
+//if-else
+num=10
+
+if [ $num -gt 5 ]
+then
+  echo "Number is greater than 5"
+else
+  echo "Number is 5 or less"
+fi
+
+//functions
+greet() {
+  echo "Good Morning!"
+}
+greet

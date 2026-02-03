@@ -1,0 +1,28 @@
+git init
+git status
+git add .
+git add filename
+git commit -m "Initial commit"
+git remote add origin https://github.com/username/repo-name.git
+git remote -v
+git branch -M main
+git push -u origin main
+
+
+
+
+// NORMAL PUSH AFTER FIRST COMMIT 
+
+git add .
+git commit -m "your message"
+git push
+
+
+
+//PUSH TO SPECIFIC BRANCH 
+
+git push origin branch-name
+git push origin dev
+
+
+
